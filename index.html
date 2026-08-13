@@ -1,12 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
+  <title>Julia Huang — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  
+  <div class="page">
+
+    <header class="site-header">
+      <p class="logo"><em>Julia</em> Huang</p>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="bento-grid">
+
+      <article class="card card--intro">
+        <img class="intro-ornament" src="assets/flower.png" alt="" role="presentation">
+        <h1>
+          Artist Redefining <em>Architecture</em> with AI&#8209;Driven Design
+        </h1>
+      </article>
+
+      <figure class="card card--portrait">
+        <img src="assets/face.png" alt="Retrato de Julia Huang">
+      </figure>
+
+      <aside class="card card--sidebar" aria-label="Projetos em destaque">
+        <div class="sidebar-top">
+          <h2>Musea <a href="#" class="icon-link" aria-label="Abrir projeto Musea">&#8599;</a></h2>
+          <figure class="sidebar-image">
+            <img src="assets/armchair.png" alt="Poltrona em ambiente rosa, projeto Musea">
+          </figure>
+        </div>
+
+        <ul class="project-list">
+          <li><a href="#">Elara</a></li>
+          <li><a href="#">Verve</a></li>
+          <li><a href="#">Zephyr</a></li>
+        </ul>
+
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/tallyscesar_pro/">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="https://www.linkedin.com/in/tallys-cesar-1a3aa41b0/">LinkedIn</a></li>
+        </ul>
+      </aside>
+
+      <section id="about" class="card card--about" aria-labelledby="about-heading">
+        <span class="spinner-icon" aria-hidden="true">&#10035;</span>
+        <h2 id="about-heading" class="visually-hidden">Sobre Julia Huang</h2>
+        <p>
+          Julia Huang is an innovative AI artist, renowned for blending
+          cutting-edge technology with creative expression. Based in LA,
+          she crafts unique digital art experiences accessible globally.
+        </p>
+      </section>
+
+      <section id="contact" class="card card--contact" aria-labelledby="contact-heading">
+        <div class="contact-top">
+          <p>Have some questions?</p>
+          <span class="icon-link" aria-hidden="true">&#8599;</span>
+        </div>
+        <h2 id="contact-heading"><a href="mailto:tallyscesardev@gmail.com">Contact me</a></h2>
+      </section>
+
+    </main>
+
+  </div>
 </body>
 </html>
