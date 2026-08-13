@@ -63,7 +63,7 @@ Por ser um projeto estático (HTML + CSS), não é necessário nenhum servidor o
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/[seu-usuario]/portfolio-website.git
+   git clone https://github.com/[seu-usuario]/dws-julia-huang-portfolio.git
    cd portfolio-website
    ```
 2. Abra o arquivo `index.html` diretamente no navegador, **ou** utilize a extensão *Live Server* do VS Code para visualizar com recarregamento automático.
@@ -75,6 +75,6 @@ Layout baseado no template gratuito **Bentolio — Portfolio Design Template**, 
 
 As imagens em `assets/` (retrato, ambiente com poltrona e ornamento floral) são *placeholders* gerados para fins de demonstração e podem ser substituídas por imagens próprias, mantendo os mesmos nomes de arquivo.
 
-## 👩‍💻 Autor(a)
+## 👨🏻‍💻 Autor
 
 Tallys Cesar Gurgel Batista — Curso de Análise e Desenvolvimento de Sistemas, IFRN Campus Pau dos Ferros.
